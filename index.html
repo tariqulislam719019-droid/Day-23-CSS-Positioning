@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+  <style>
+
+body {
+  padding: 0;
+  margin: 0;
+  background: #bdb2ed;
+  font-family: Arial, Roboto, system-ui, monospace, cursive, sans-serif;
+}
+
+    h2 {
+
+      text-align: center;
+      border: 2px solid orange;
+      border-radius: 18px;
+    }
+
+p {
+background: #ff14a9;
+  color: white;
+
+
+  
+}
+
+    
+.box {
+  width: 150px;
+  height: 150px;
+  background: #ff5959;
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 2;
+}
+
+.parent {
+  width: 400px;
+  height: 300px;
+  background: #555;
+
+  position: relative;
+}
+
+.box2 {
+  background: orange;
+  bottom: 70px;
+  left: 40px;
+  z-index: 1;
+}
+.fixed-btn {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+
+  width: 90px;
+  height: 90px;
+  border: none;
+  border-radius: 50%;
+  background: #00ff88;
+  font-size: 30px;
+  z-index: 999;
+  box-shadow: 0 4px 12px rgb(77,77,255);
+
+  cursor: pointer;
+  
+  }
+    
+.sticky-title {
+  position: sticky;
+  top: 0;
+  background: #00c5cf;
+  color: white;
+  padding: 15px;
+  }
+.badge {
+  position: absolute;
+  top: 0;
+  left: 20px;
+
+width: 90px;
+  height: 90px;
+  border: none;
+  border-radius: 50%;
+  background: #ff00c2;
+  font-size: 30px;
+  z-index: 999;
+  box-shadow: 0 4px 12px rgb(255, 57, 248);
+
+  
+  
+}
+    
+  </style>
+
+</head>
+
+<body>
+<h2 class="sticky-title">My Section</h2>
+  <p>Experiment CSS</p>
+  <p>I'm learning css</p>
+  <p>Trying to be perfect in the web development</p>
+  <p>Now my point is dont'give up at any cost albeit it takes a longer</p>
+  <p> “When a man says I cannot, he has made a suggestion to himself. He has weakened his power of accomplishing that which otherwise would have been accomplished.” [Muhammad Ali]</p>
+<p>My hobby is Reading, Teaching, Learning</p>
+  <p>“When the world pushes you to your knees, you’re in the perfect position to pray.” – [Rumi].</p>
+<p>Whoever stands for the truth is tested with trials</p>
+  <p>Good speak</p>
+  <p>Spending time family</p>
+  <p>Good communication</p>
+
+<p>Values of time</p>
+  <p>Respect each other</p>
+  
+<p> Do Not Weaken, Do Not Grieve</p>
+<p>On Ease Through Hardship</p>
+<p> Promise for Those Who Strive</p>
+<p></p>
+<p>There is a Path to Solutions and Unexpected Provision</p>
+<p>Men and women have equal rewards for their deeds.</p>
+<p>You will die the way you Lived.</p>
+<p>No one knows what is kept hidden from them as a reward for their good deeds.
+
+Islamic Bio </p>
+<p>Speak only when your words are more beautiful than silence</p>
+<p>Faith is not just a feeling, it is a journey of the heart and soul</p>
+
+  
+  <div class="parent">
+  <div class="box">Box 1</div>
+    <div class="box box2">Box 2</div>
+    
+    <button class="fixed-btn">+</button>
+    <div class="badge">NEW</div>
+  
+  </div>
+
+
+</body>
+</html>
